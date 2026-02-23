@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YZ | Portfolio Profesional</title>
+    <link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+    <!-- Botón de Tema Flotante -->
+    <button class="theme-toggle" id="themeToggle" title="Cambiar tema">
+        <svg class="icon moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <svg class="icon sun-icon"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+    </button>
+
+    <!-- Navegación -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">YZ.</div>
+            <div class="nav-links">
+                <a href="#home" class="active">Inicio</a>
+                <a href="#about">Sobre mí</a>
+                <a href="#projects">Proyectos</a>
+                <!-- <a href="#contact">Contacto</a> -->
+            </div>
+            <a href="#contact" class="btn btn-primary">Contratar</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text reveal">
+                    <h1>Desarrollador <span>Full Stack</span></h1>
+                    <p>Creo soluciones digitales de alto impacto con un enfoque en el rendimiento y la experiencia del usuario.</p>
+                    <div class="flex gap-1">
+                        <a href="#projects" class="btn btn-dark">
+                            Proyectos
+                            <svg class="icon"><path d="M9 18l6-6-6-6"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image reveal delay-2">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800" alt="Foto de Perfil de Juan">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="reveal">
+                    <h2 class="section-title">
+                        <svg class="icon icon-primary"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        Sobre mí
+                    </h2>
+                    <div class="title-line"></div>
+                    <p>Soy un ingeniero de software apasionado por construir aplicaciones web modernas. Me especializo en arquitecturas limpias y escalables.</p>
+                </div>
+                <div class="reveal delay-2">
+                    <div class="skills-container">
+                        <h3 class="mb-1">Mis Habilidades</h3>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="projects-header reveal">
+                <h2 class="section-title justify-center">Proyectos</h2>
+                <p class="secondary-text">Explora mi trabajo reciente</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-img-container">
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=800');"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags mb-1 flex gap-1">
+                            <span class="tag">Ecommerce</span>
+                        </div>
+                        <h3 class="mb-1">Tienda Online Pro</h3>
+                        <p class="secondary-text">Plataforma completa de comercio electrónico.</p>
+                    </div>
+                </div>
+                <div class="project-card reveal delay-1">
+                    <div class="project-img-container">
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1454165833767-027eeef1593e?auto=format&fit=crop&q=80&w=800');"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags mb-1 flex gap-1">
+                            <span class="tag">Saas</span>
+                        </div>
+                        <h3 class="mb-1">Gestor de Equipos</h3>
+                        <p class="secondary-text">Herramienta colaborativa para trabajo remoto.</p>
+                    </div>
+                </div>
+                <div class="project-card reveal delay-2">
+                    <div class="project-img-container">
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800');"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags mb-1 flex gap-1">
+                            <span class="tag">AI</span>
+                        </div>
+                        <h3 class="mb-1">Analizador de Datos AI</h3>
+                        <p class="secondary-text">Uso de inteligencia artificial para insights empresariales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-box reveal">
+                <div class="flex flex-column gap-1">
+                    <h2 class="section-title">Hablemos</h2>
+                    <p class="mb-2">¿Tienes un proyecto interesante?</p>
+                    <div class="flex flex-column gap-1">
+                        <div class="contact-info-item">
+                            <svg class="icon icon-primary"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>contacto@ejemplo.com</span>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm">
+                    <div class="form-group mb-1">
+                        <label class="mb-1 block fw-700">Nombre</label>
+                        <input type="text" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group mb-1">
+                        <label class="mb-1 block fw-700">Email</label>
+                        <input type="email" placeholder="tu@email.com" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full justify-center mt-1">Enviar</button>
+                    <p id="successMsg" class="success-message">¡Mensaje enviado!</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> YZ. All rights reserved</p>
+    </footer>
+    <script src="./src/js/script.js"></script>
+</body>
+</html>
